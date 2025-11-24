@@ -1,0 +1,6 @@
+@echo off
+echo Starting Visitor Counter Backend...
+echo.
+echo Connecting to Railway Redis...
+echo.
+java -Dspring.data.redis.url="redis://default:yMKTrWLaJCFrjFKfmJpQJFjIBNOCdPRm@nozomi.proxy.rlwy.net:13231" -jar target/visitor-counter-1.0.0.jar
